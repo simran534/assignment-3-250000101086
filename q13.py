@@ -1,0 +1,5 @@
+s = input("Enter a string: ")
+start_ch = input("Enter starting character: ")
+end_ch = input("Enter ending character: ")
+print("Starts with character:", s.startswith(start_ch))
+print("Ends with character:", s.endswith(end_ch))
